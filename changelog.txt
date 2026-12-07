@@ -1,3 +1,27 @@
+v27.2.3:
+    - Added FUT Cards to Player Presets
+    - Added option to bulk create players with 4 presets:
+        - Male Icons
+        - Male Heroes
+        - Female Icons
+        - Female Heroes
+
+v27.2.2:
+    - Work with FC 27 v1.3.0
+
+v27.2.1:
+    - Added to Player Editor:
+        - Growth Profile
+    - Added to LUA API:
+        - New Events
+            - GameplayDatabaseInitEvent
+            - PressAnyKeyReachedEvent
+        - New Functions
+            - CreateDirectories
+            - DeleteDirectories
+    - Fixed marking players as loaned out if the loan has expired
+    - Fixed clearing transfer request status when removing player from transfer list
+
 v27.2.0:
     - Added to Player Editor:
         - Never Tired
