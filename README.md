@@ -16,7 +16,7 @@ Join [Discord](https://discord.gg/yxAbpmNaFX)
     - Runs the game without the anticheat. Offline use only.
 - [Players Editor](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Editing-Player)
     - Can be used as scouting tool
-    - Edit attributes, apperance, accessories, playstyles and many other!
+    - Edit attributes, appearance, accessories, playstyles and many other!
     - [Create Player](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Create-Player)
     - [Bulk Edit Players](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Bulk-Editing)
     - [Import](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Importing-Miniface) or [Generate](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Generating-Miniface) Minifaces
@@ -36,7 +36,7 @@ Join [Discord](https://discord.gg/yxAbpmNaFX)
     - View all transfers done in current season and quickly undo them if needed
 - [Database Editor](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Editing-Database)
 - [LUA API](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/LUA-API-v2)
-    - Custom lua engine that allows you to programatically interact with the game
+    - Custom lua engine that allows you to programmatically interact with the game
 - Other
     - Speedhack
     - Replace & Add legacy files
